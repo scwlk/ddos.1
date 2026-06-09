@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDOS PANEL</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #ffffff; /* 完全な白背景 */
+            color: #000000;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 60px 20px;
+        }
+
+        /* 余計な四角を排除した、記号だけのDDOSアート文字 */
+        .ddos-logo {
+            font-family: monospace;
+            font-weight: bold;
+            font-size: 18px;
+            line-height: 1.3;
+            white-space: pre;
+            margin-bottom: 30px;
+            text-align: center;
+            user-select: none;
+        }
+
+        /* しっかり空白がついたまっすぐな区切り線 ----- */
+        .divider {
+            width: 100%;
+            max-width: 600px;
+            color: #000000;
+            letter-spacing: 10px; /* 空白をしっかりあける */
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 40px;
+            user-select: none;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        /* プラントを記述する真っ黒な角丸ボックス */
+        .plant-container {
+            width: 100%;
+            max-width: 550px;
+            margin-bottom: 35px;
+        }
+
+        .plant-box {
+            width: 100%;
+            height: 160px;
+            background-color: #000000; /* 真っ黒 */
+            border-radius: 16px; /* しっかりした角丸 */
+            border: none;
+            padding: 20px;
+            color: #ffffff; /* 入力文字は白 */
+            font-size: 16px;
+            font-family: inherit;
+            resize: none;
+            outline: none;
+        }
+
+        .plant-box::placeholder {
+            color: #444444;
+        }
+
+        /* 紫色の角丸で、少し横長のATTACKボタン */
+        .attack-btn-container {
+            width: 100%;
+            max-width: 550px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .attack-btn {
+            width: 260px; /* 少し横長 */
+            height: 55px;
+            background-color: #4a148c; /* 紫色のボタン */
+            border: none;
+            border-radius: 14px; /* 角丸 */
+            color: #ff4081; /* ピンクの文字 */
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 4px;
+            cursor: pointer;
+            outline: none;
+            /* ピンクの発光ネオンエフェクト */
+            text-shadow: 0 0 8px #ff4081, 0 0 15px #ff4081;
+            box-shadow: 0 0 15px rgba(255, 64, 129, 0.5);
+            transition: all 0.1s ease;
+        }
+
+        /* タップ・クリックしたときの沈む動き */
+        .attack-btn:active {
+            transform: scale(0.98);
+            box-shadow: 0 0 8px rgba(255, 64, 129, 0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. 周りに変な四角のない、純粋なDDOS記号アート -->
+    <div class="ddos-logo">■■■■    ■■■■    ■■■■■   ■■■■■
+■   ■   ■   ■   ■   ■   ■    
+■   ■   ■   ■   ■   ■   ■■■■■
+■   ■   ■   ■   ■   ■       ■
+■■■■  / ■■■■  \ ■■■■■ / ■■■■■</div>
+
+    <!-- 2. 空白がついたまっすぐな区切り線 -->
+    <div class="divider">-------------------------------------------------</div>
+
+    <!-- 3. プラントを書くための真っ黒な角丸の枠 -->
+    <div class="plant-container">
+        <textarea class="plant-box" placeholder="ここにプラントを記述..."></textarea>
+    </div>
+
+    <!-- 4. 紫の角丸ボタン ＋ ピンク発光文字のATTACK（少し横長） -->
+    <div class="attack-btn-container">
+        <button class="attack-btn">ATTACK</button>
+    </div>
+
+</body>
+</html>
