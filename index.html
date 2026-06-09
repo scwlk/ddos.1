@@ -22,8 +22,9 @@
             padding: 60px 20px;
         }
 
-        /* 余計な四角を排除した、記号だけのDDOSアート文字 */
+        /* 🟣 上の文字を紫色に変更 ＆ 文字サイズを少し強調 */
         .ddos-logo {
+            color: #a812ff; /* 鮮やかな紫色 */
             font-family: monospace;
             font-weight: bold;
             font-size: 18px;
@@ -32,6 +33,8 @@
             margin-bottom: 30px;
             text-align: center;
             user-select: none;
+            /* ほんのり紫のサイバー発光感を追加 */
+            text-shadow: 0 0 4px rgba(168, 18, 255, 0.3);
         }
 
         /* しっかり空白がついたまっすぐな区切り線 ----- */
@@ -109,22 +112,18 @@
 </head>
 <body>
 
-    <!-- 1. 周りに変な四角のない、純粋なDDOS記号アート -->
-    <div class="ddos-logo">■■■■    ■■■■    ■■■■■   ■■■■■
-■   ■   ■   ■   ■   ■   ■    
-■   ■   ■   ■   ■   ■   ■■■■■
-■   ■   ■   ■   ■   ■       ■
-■■■■  / ■■■■  \ ■■■■■ / ■■■■■</div>
+    <div class="ddos-logo">■■/■/     ■■/■/     ■■■■■\    ■■■■■/
+■   / ■   ■   / ■   ■    \ ■   ■    / 
+■   \ ■   ■   \ ■   ■■■■■/   ■■■■■\ 
+■   / ■   ■   / ■   ■          /        ■
+■■/■/  /  ■■/■/  \  ■■■■■  /  ■■■■■/</div>
 
-    <!-- 2. 空白がついたまっすぐな区切り線 -->
     <div class="divider">-------------------------------------------------</div>
 
-    <!-- 3. プラントを書くための真っ黒な角丸の枠 -->
     <div class="plant-container">
         <textarea class="plant-box" placeholder="ここにプラントを記述..."></textarea>
     </div>
 
-    <!-- 4. 紫の角丸ボタン ＋ ピンク発光文字のATTACK（少し横長） -->
     <div class="attack-btn-container">
         <button class="attack-btn">ATTACK</button>
     </div>
